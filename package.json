@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Makes Cmd/Ctrl+Enter insert a line break in the composer and moves the previous accelerated send gesture to a small steer button beside Send.",
+  "license": "Apache-2.0",
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
@@ -16,7 +17,8 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },

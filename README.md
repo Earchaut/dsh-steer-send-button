@@ -40,3 +40,8 @@ Client 端注册了三个 effect 和一个插槽条目：
 - `cordis.patch.yml` — 插入 `steer-send` 配置行。
 - `locale/en.json`、`locale/zh.json` — 插件管理器中的标题和描述。
 - `icon.svg` — 插件列表图标。
+- `LICENSE` — Apache License 2.0 许可证全文。
+
+## 许可证
+
+本项目采用 [Apache License 2.0](LICENSE) 许可。

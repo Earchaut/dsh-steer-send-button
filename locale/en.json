@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Composer Ctrl+Enter newline and steer button",
+    "description": "Inserts a line break on Cmd/Ctrl+Enter in the message composer and moves the previous accelerated send gesture to a small steer button beside Send."
+  }
+}
